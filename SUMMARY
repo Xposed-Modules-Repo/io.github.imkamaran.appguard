@@ -1,1 +1,1 @@
-Per-app privacy controls: hide or fake location, Wi-Fi, SIM/carrier, device IDs, contacts, clipboard and sensors, with a local audit log.
+Per-app privacy controls for rooted Android with a local audit log. Requires libxposed API 102+ and remote preferences.
